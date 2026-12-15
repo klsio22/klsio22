@@ -20,11 +20,12 @@ I'm a passionate **Web Developer** focused on creating meaningful digital experi
 
 ## 🎯 About Me
 
-- 🔭 **Currently:** Working as a Web Developer specializing in **VTEX CMS/VTEX IO** e-commerce platforms
-- 🌱 **Goal:** Evolving into a proficient Full-Stack Developer with focus on backend technologies
-- 💡 **Mindset:** Always eager to learn new programming languages and enhance both technical and soft skills
-- 📚 **Purpose:** Using GitHub to document my learning journey and personal projects
-- 💬 **Open to:** Questions, collaborations, and interesting conversations about tech
+- 💼 **Currently:** Full Stack Developer with a front-end focus in React, Next.js and TypeScript on the front, Node.js, NestJS, Laravel and Spring on the back
+- 🛒 **Background:** front-end work on large e-commerce and corporate projects (VTEX IO, TOTVS), with a strong eye for performance, Core Web Vitals and design systems
+- 🤖 **AI-assisted development:** I use AI agents (Claude Code, GitHub Copilot, Cursor) in my daily workflow — from specs and prototyping to code, tests and reviews — with my own project rules, reusable skills and human review on every change
+- 🎓 **Studying:** Technology in Internet Systems (TSI) at UTFPR – Guarapuava
+- 🌱 **Goal:** going deeper into backend architecture (Clean Architecture, SOLID, automated tests, CI/CD)
+- 💬 **Open to:** questions, collaborations and good conversations about tech
 - 📫 **Contact:** [klesio.dev@gmail.com](mailto:klesio.dev@gmail.com)
 
 ---
@@ -86,6 +87,12 @@ I'm a passionate **Web Developer** focused on creating meaningful digital experi
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
 ![Zorin OS](https://img.shields.io/badge/Zorin_OS-0CC1F3?style=flat&logo=zorin&logoColor=white)
+
+### **AI-Assisted Development**
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat&logo=githubcopilot&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)
 
 ---
 
