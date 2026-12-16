@@ -20,10 +20,10 @@ I'm a passionate **Web Developer** focused on creating meaningful digital experi
 
 ## 🎯 About Me
 
-- 💼 **Currently:** Full Stack Developer with a front-end focus in React, Next.js and TypeScript on the front, Node.js, NestJS, Laravel and Spring on the back
+- 💼 **Currently:** Full-Stack Developer with a front-end focus in React, Next.js and TypeScript on the front, Node.js, NestJS, Laravel and Spring on the back
 - 🛒 **Background:** front-end work on large e-commerce and corporate projects (VTEX IO, TOTVS), with a strong eye for performance, Core Web Vitals and design systems
-- 🤖 **AI-assisted development:** I use AI agents (Claude Code, GitHub Copilot, Cursor) in my daily workflow — from specs and prototyping to code, tests and reviews — with my own project rules, reusable skills and human review on every change
-- 🎓 **Studying:** Technology in Internet Systems (TSI) at UTFPR – Guarapuava
+- 🤖 **AI-assisted development:** I use AI agents (Claude Code, GitHub Copilot, Cursor) in my daily workflow, from specs and prototyping to code, tests and reviews, with my own project rules, reusable skills and human review on every change
+- 🎓 **Studying:** Technology in Internet Systems (TSI) at UTFPR, Guarapuava
 - 🌱 **Goal:** going deeper into backend architecture (Clean Architecture, SOLID, automated tests, CI/CD)
 - 💬 **Open to:** questions, collaborations and good conversations about tech
 - 📫 **Contact:** [klesio.dev@gmail.com](mailto:klesio.dev@gmail.com)
