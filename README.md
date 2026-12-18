@@ -6,7 +6,11 @@
 
 
 
-I'm a passionate **Web Developer** focused on creating meaningful digital experiences. I thrive on building solutions that make a real impact while continuously challenging myself to grow both technically and professionally.
+**Full Stack Developer** | React, Next.js, Node.js, TypeScript, Java/Spring and PHP/Laravel | AI-assisted development
+
+I build web applications from requirements to delivery, focused on meaningful digital experiences and solutions that make a real impact, while continuously growing both technically and professionally.
+
+🌐 **Portfolio:** [klesio-dev.vercel.app](https://klesio-dev.vercel.app)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
