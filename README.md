@@ -102,5 +102,5 @@ I build web applications from requirements to delivery, focused on meaningful di
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kl%C3%A9sio-ant%C3%B4nio-do-nascimento-767081204/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kl%C3%A9sio-nascimento-767081204/)
 
